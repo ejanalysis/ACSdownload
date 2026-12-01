@@ -128,10 +128,10 @@ bg <- get_acs_new(parallel = TRUE, ...)
 
 - [tidycensus](https://walker-data.com/tidycensus/index.html) –
   API-driven, easier for small slices, requires a key.
-- [EJAM](https://github.com/ejanalysis/EJAM) – the EPA EJSCREEN / EJAM
-  toolchain that consumes the data this package produces. EJAM’s
-  `tables_ejscreen_acs` is the authoritative list of EJSCREEN tables and
-  is mirrored here as `ejscreen_acs_tables`.
+- [EJAM](https://github.com/Public-Environmental-Data-Partners/EJAM) –
+  the EPA EJSCREEN / EJAM toolchain that consumes the data this package
+  produces. EJAM’s `tables_ejscreen_acs` is the authoritative list of
+  EJSCREEN tables and is mirrored here as `ejscreen_acs_tables`.
 
 ## Documentation
 
